@@ -50,7 +50,7 @@ alerts:
     smtp_host: ""
     smtp_port: 587
     from_addr: ""
-    to_addr: "frankouassi7@icloud.com"
+    to_addr: ""
     smtp_password_env: "SMTP_PASSWORD"   # lu depuis une variable d'environnement, jamais en clair ici
   webhook:
     enabled: false
